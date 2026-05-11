@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"/>
+    <item android:id="@+id/per"
+        android:title="persone"
+        android:icon="@drawable/baseline_person_24"/>
+    <item
+        android:title=""
+        />
+    <item android:id="@+id/sett"
+        android:title="setting"
+        android:icon="@drawable/baseline_settings_24"/>
+    <item android:id="@+id/sear"
+        android:title="search"
+        android:icon="@drawable/baseline_search_24"/>
+
+</menu>

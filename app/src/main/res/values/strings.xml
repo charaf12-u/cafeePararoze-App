@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Cofee Pararoz</string>
+
+
+    <string name="connection">Connection</string>
+    <string name="num">numero</string>
+    <string name="pass">Pass Word</string>
+    <string name="creét">I\'dont un connet</string>
+
+    <string name="user">nom</string>
+    <string name="Rpass">R Pass Word</string>
+    <string name="sexe">SEXE :</string>
+    <string name="swit">Akbar min 18 ans</string>
+    <string name="M">M</string>
+    <string name="F">F</string>
+    <string name="valide">vlide</string>
+
+
+
+
+</resources>

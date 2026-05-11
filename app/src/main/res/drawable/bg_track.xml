@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_checked="true"
+        android:state_enabled="false"
+        android:drawable="@drawable/on_disable"/>
+
+    <item android:state_checked="false"
+        android:state_enabled="false"
+        android:drawable="@drawable/of_disable">
+    </item>
+
+    <item android:state_checked="true"
+        android:state_enabled="true"
+        android:drawable="@drawable/on_switch">
+    </item>
+
+    <item android:state_checked="false"
+        android:state_enabled="true"
+        android:drawable="@drawable/of_switch"/>
+
+</selector>

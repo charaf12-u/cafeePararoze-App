@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/bg"
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <RelativeLayout
+            android:layout_gravity="center_vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <EditText
+                android:textColorHint="#B3333333"
+                android:id="@+id/ednum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_edit"
+                android:hint="@string/num"
+                android:textSize="30dp"
+                android:inputType="number"
+                android:padding="10dp">
+
+            </EditText>
+            <EditText
+                android:inputType="textPassword"
+                android:textColorHint="#B3333333"
+                android:id="@+id/edpass"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ednum"
+                android:background="@drawable/bg_edit"
+                android:hint="@string/pass"
+                android:textSize="30dp"
+                android:padding="10dp"
+                android:layout_marginTop="20dp">
+
+            </EditText>
+
+            <TextView
+                android:id="@+id/crée_connt"
+                android:textColor="#A09F9F"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/edpass"
+                android:textSize="20dp"
+                android:layout_marginTop="15dp"
+                android:gravity="center"
+                android:text="@string/creét">
+
+            </TextView>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/crée_connt"
+                android:id="@+id/conextion"
+                android:textColor="@color/col"
+                android:gravity="center"
+                android:textSize="30dp"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:text="@string/connection"
+                android:background="@drawable/button" />
+
+        </RelativeLayout>
+
+
+
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

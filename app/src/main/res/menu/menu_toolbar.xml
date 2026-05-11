@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/quiter"
+        android:title="quiter"
+        app:showAsAction="never">
+    </item>
+    <item android:id="@+id/apropose"
+        android:title="A propos"
+        app:showAsAction="never">
+    </item>
+    <item android:id="@+id/parametre"
+        android:title="parametre"
+        app:showAsAction="never">
+    </item>
+</menu>
